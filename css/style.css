@@ -1,0 +1,11 @@
+body {
+    background-color: #F7ECDE;
+    font-family: "PT Sans Caption", sans-serif;
+
+}
+
+.heading,
+.boderBtn{
+    border-bottom: 2px #000 dashed;
+    padding: 40px 0;
+}

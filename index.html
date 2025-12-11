@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- link css Font Awesome -->
+    <link rel="stylesheet" href="./css/all.min.css">
+    <!-- link css bootstrap -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- link main css -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="./images/js.jpg">
+    <title>Bookmark</title>
+</head>
+
+<body>
+    <main class="text-center">
+        <header class="container px-5">
+            <h1 class="heading">Bookmark</h1>
+        </header>
+        <div class="form container mt-2 px-5">
+            <p class="fw-bold fs-3"> <i class="fa-solid fa-bookmark"></i>
+                Bookmark your favorite sites
+                <i class="fa-solid fa-bookmark"></i>
+            </p>
+            <div class="input-group mb-4">
+                <label for="bookName"> <i class="fa-solid fa-book-bookmark"></i> Site Name</label>
+                <input type="text" placeholder="Bookmark Name" id="bookName" class="form-control w-100 mt-3 rounded-2">
+            </div>
+            <div class="input-group">
+                <label for="websiteUrl"> <i class="fa-solid fa-link"></i> Site Url</label>
+                <input type="text" placeholder="Website URL" id="websiteUrl" class="form-control w-100 mt-2 rounded-2">
+            </div>
+            <div class="boderBtn mb-5 pt-3">
+                <button class="btn btn-danger btnSupmit py-2 px-5">Submit</button>
+            </div>
+            <div class="alert alert-danger d-none" role="alert">
+                Please fill in the fields!
+            </div>
+        </div>
+        <div class="container input-group px-5">
+            <input type="text" placeholder="Search" class="form-control mb-4" id="searchInput">
+        </div>
+
+        <div class="container px-5">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Index</th>
+                        <th>Website Name</th>
+                        <th>Visit</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody class="tbody"></tbody>
+            </table>
+        </div>
+    </main>
+    <!-- link Bootstrap JS -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- link main JS -->
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
